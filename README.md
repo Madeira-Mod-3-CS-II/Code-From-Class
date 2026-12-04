@@ -9,3 +9,5 @@
 **11/20/2026** - Basics of tuples with examples. See file ```tuple_prac.py```
 
 **12/2/2026** - Introduction to files. See files ```files.py``` and ```madlibs.py```
+
+**12/3/2026** - Introduction to relational data. See files ```relational_data.py``` and ```holiday_movie_sales.csv```.
