@@ -13,3 +13,5 @@
 **12/3/2026** - Introduction to relational data. See files ```relational_data.py``` and ```holiday_movie_sales.csv```.
 
 **12/7/2026** - Introduction to regular expressions. See file ```regular_ex.py```.
+
+**12/8/2026** - More on Regular Expressions. See file ```regex_examples.py```.
